@@ -118,8 +118,8 @@ class RxCallbacks : public BLECharacteristicCallbacks {
       // Это команда управления потенциометрами
       handleCommand(msg);
     } else {
-      // Эхо: возвращаем сообщение с префиксом "++"
-      bleSend("++" + msg);
+      // Эхо: возвращаем сообщение с префиксом "+"
+      bleSend("+" + msg);
     }
   }
 };
